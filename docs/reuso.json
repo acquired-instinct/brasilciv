@@ -1,0 +1,121 @@
+{
+  "origem": "https://karpathy.ai/usaciv/usaciv-source.zip",
+  "licenca": "MIT",
+  "arquivos": [
+    {
+      "path": "LICENSE",
+      "sha256_original": "524ef04febfda81cc092c4b9fa2c7658e4f0e1f97ecec650d372344085012d22"
+    },
+    {
+      "path": "pipeline/__init__.py",
+      "sha256_original": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "pipeline/core/__init__.py",
+      "sha256_original": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "pipeline/core/fetch.py",
+      "sha256_original": "6c0922bc5644c82de5af24c7ee1b807fe49fcb6673eeb59cf38d54ba7d873724"
+    },
+    {
+      "path": "pipeline/core/paths.py",
+      "sha256_original": "9d8b3726c9375211e9f49713482252925ff1fb17ef3afbcd5a6e1383cfabd4ac"
+    },
+    {
+      "path": "pipeline/core/source.py",
+      "sha256_original": "7d98f4360635b6b56624987079fdd6d7c306dc455f4e7360e574ceaa5cdce526"
+    },
+    {
+      "path": "pipeline/core/store.py",
+      "sha256_original": "0d0d608de283e6b0f05099bd049c4545923d0fddb05ba442ebaaf43ff0ccc737"
+    },
+    {
+      "path": "pipeline/core/hexgrid.py",
+      "sha256_original": "b7527ac460da3bc7e6c89744de6faa742f5c3446609645e72fc61ecd154ad464"
+    },
+    {
+      "path": "tests/test_fetch.py",
+      "sha256_original": "4b43932636129247e262c199ac1e4691d9dc5a040cd81bbc71e7af5ed2bf9750"
+    },
+    {
+      "path": "tests/test_store.py",
+      "sha256_original": "7f673c8ab0b77711b3caae191d2ceb18d8e4a8502a4c312bc8d93c108ec717c0"
+    },
+    {
+      "path": "tests/test_hexgrid.py",
+      "sha256_original": "5253189ee353f33edf5e2fb8efcfa05afb77fd80f01f230ad865520b2a8f9eee"
+    },
+    {
+      "path": "tests/fixtures/hex_cases.json",
+      "sha256_original": "4844d59801042679d045e12c5235cb6cc0a5fa6626cd62e73090b3914effa12b"
+    },
+    {
+      "path": "tests/make_hex_fixture.py",
+      "sha256_original": "ff95e75229954eaff802f7ce5ed829d64044ade8466dc4d9dacb4e518bd802e2"
+    },
+    {
+      "path": "web/js/camera.js",
+      "sha256_original": "6621466c810cf5426d3aa74cdfe7f2bc140ae69d40abc87796ef3e2a07baa43e",
+      "adaptacao": "Limites da câmera consideram a área visível ao lado dos painéis."
+    },
+    {
+      "path": "web/js/hex.js",
+      "sha256_original": "0a7e4af8d3218842611f6d1c229dd4244971ad1ad22b771c17245e166c0036c9"
+    },
+    {
+      "path": "web/js/color.js",
+      "sha256_original": "1b53461b7c92c2529ae3d32605d500282ac8cbc73912ef685950658650515809"
+    },
+    {
+      "path": "web/js/render/art/sprites.js",
+      "sha256_original": "8f89f742d537345b173c99a2c6957d51b215422c2a7d596dd4ba18130bf66264"
+    },
+    {
+      "path": "web/js/render/art/lod.js",
+      "sha256_original": "662f0ff0ad0e712a4795647d33d242c5f5f0cc9e15a70dd20fa8f1d3f8cea053"
+    },
+    {
+      "path": "web/js/render/art/water.js",
+      "sha256_original": "0b6c23970b65cb0aa3557945d65e28138f9375d87b85740baf95ef426cdfe340"
+    },
+    {
+      "path": "web/js/render/art/improvements.js",
+      "sha256_original": "bdcf36f94b0d571a0639982c91dddd44e9601ce54326a2e5a0fc3d7b8f14fcd2"
+    },
+    {
+      "path": "web/js/render/art/city.js",
+      "origem_path": "web/js/render/art/city.js",
+      "sha256_original": "575ec157a4a59b7452a4836800946e33347ff8f4b97bc06bf598098caee73502",
+      "adaptacao": "Arte de cidades; substitui pressupostos dos EUA e remove o Capitólio."
+    },
+    {
+      "path": "web/js/render/art/relief.js",
+      "origem_path": "web/js/render/art/terrain.js",
+      "sha256_original": "e63c4f9f76a73cd1abe396abcad48f2181c95c053337c3ce28eb22e3fab7d67e",
+      "adaptacao": "Desenho de colinas e montanhas, sem inferência de neve ou regiões dos EUA."
+    },
+    {
+      "path": "web/js/render/art/biome.js",
+      "origem_path": "web/js/render/art/terrain.js",
+      "sha256_original": "e63c4f9f76a73cd1abe396abcad48f2181c95c053337c3ce28eb22e3fab7d67e",
+      "adaptacao": "Copas agrupadas, sombras e texturas de cultivo, recortadas pela cobertura observada. Sem as regras de localização, coníferas ou cores de outono do original."
+    },
+    {
+      "path": "web/js/render/banners.js",
+      "origem_path": "web/js/render/banners.js",
+      "sha256_original": "b1c1408b85cb4df6c69af7b7bde6c2639e371e4df0b3c8bd1f5b33ee590558ec",
+      "adaptacao": "Cores e acabamento das placas; população formatada em português."
+    },
+    {
+      "path": "pipeline/core/geo.py",
+      "origem_path": "pipeline/core/geo.py",
+      "sha256_original": "a17f47e3d17f48cbc26172ac562786bf5690f55a9f8ca991c23ad6a3d5a69d82",
+      "adaptacao": "Projeção equivalente e geometria adaptadas, com inversa para o hemisfério sul."
+    }
+  ],
+  "alteracoes_iniciais": {
+    "pipeline/core/fetch.py": "Identificacao do cliente HTTP como brasilciv.",
+    "pipeline/core/source.py": "Exemplo de ano de referencia do IBGE."
+  }
+}

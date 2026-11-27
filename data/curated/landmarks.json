@@ -1,0 +1,258 @@
+{
+  "asOf": "2026-11-26",
+  "selectionRule": "Seleção editorial inicial para arte própria, com locais nas cinco regiões. A cobertura não inclui todos os municípios.",
+  "landmarks": [
+    {
+      "id": "iphan:113",
+      "name": "MASP",
+      "sourceName": "Museu de Arte de São Paulo Assis Chateaubriand: edifício e acervo móvel  constituído pelos cavalete",
+      "municipalityId": "3550308",
+      "sourceId": "iphan-sicg",
+      "sourceRecordId": "113",
+      "sourceUrl": "https://sicg.iphan.gov.br/sicg/bem/visualizar/113",
+      "lon": -46.6559,
+      "lat": -23.5617,
+      "motif": "masp",
+      "visualReference": {
+        "url": "https://commons.wikimedia.org/wiki/File:Vista_a%C3%A9rea_de_la_Avenida_Paulista_de_S%C3%A3o_Paulo_05.jpg",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Vista_a%C3%A9rea_de_la_Avenida_Paulista_de_S%C3%A3o_Paulo_05.jpg/960px-Vista_a%C3%A9rea_de_la_Avenida_Paulista_de_S%C3%A3o_Paulo_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "checkedAt": "2026-11-26",
+        "features": "Pórticos vermelhos e corpo suspenso envidraçado."
+      }
+    },
+    {
+      "id": "iphan:4015",
+      "name": "Cristo Redentor",
+      "sourceName": "Cristo Redentor, estátua erigida no Penhasco do Corcovado",
+      "municipalityId": "3304557",
+      "sourceId": "iphan-sicg",
+      "sourceRecordId": "4015",
+      "sourceUrl": "https://sicg.iphan.gov.br/sicg/bem/visualizar/4015",
+      "lon": -43.2113,
+      "lat": -22.952,
+      "motif": "cristo-redentor",
+      "visualReference": {
+        "url": "https://commons.wikimedia.org/wiki/File:Christ_the_Redeemer_-_Cristo_Redentor.jpg",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Christ_the_Redeemer_-_Cristo_Redentor.jpg/960px-Christ_the_Redeemer_-_Cristo_Redentor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "checkedAt": "2026-11-26",
+        "features": "Braços abertos, túnica e pedestal."
+      }
+    },
+    {
+      "id": "iphan:753",
+      "name": "Congresso Nacional",
+      "sourceName": "Congresso Nacional",
+      "municipalityId": "5300108",
+      "sourceId": "iphan-sicg",
+      "sourceRecordId": "753",
+      "sourceUrl": "https://sicg.iphan.gov.br/sicg/bem/visualizar/753",
+      "lon": -47.8642,
+      "lat": -15.7995,
+      "motif": "congresso-nacional",
+      "visualReference": {
+        "url": "https://commons.wikimedia.org/wiki/File:Congresso_do_Brasil.jpg",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Congresso_do_Brasil.jpg/960px-Congresso_do_Brasil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "checkedAt": "2026-11-26",
+        "features": "Torres gêmeas e duas cúpulas de sentidos opostos."
+      }
+    },
+    {
+      "id": "iphan:40",
+      "name": "Teatro Amazonas",
+      "sourceName": "Teatro Amazonas",
+      "municipalityId": "1302603",
+      "sourceId": "iphan-sicg",
+      "sourceRecordId": "40",
+      "sourceUrl": "https://sicg.iphan.gov.br/sicg/bem/visualizar/40",
+      "lon": -60.0234,
+      "lat": -3.1303,
+      "motif": "teatro-amazonas",
+      "visualReference": {
+        "url": "https://commons.wikimedia.org/wiki/File:Teatro_Amazonas_Atualmente_01.jpg",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Teatro_Amazonas_Atualmente_01.jpg/960px-Teatro_Amazonas_Atualmente_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "checkedAt": "2026-11-26",
+        "features": "Fachada rosada, colunas claras e cúpula colorida."
+      }
+    },
+    {
+      "id": "iphan:780",
+      "name": "Ver-o-Peso",
+      "sourceName": "Conjunto arquitetônico e paisagístico \"Ver-o-Peso\" e áreas adjacentes, Praça Pedro II e Boulevard",
+      "municipalityId": "1501402",
+      "sourceId": "iphan-sicg",
+      "sourceRecordId": "780",
+      "sourceUrl": "https://sicg.iphan.gov.br/sicg/bem/visualizar/780",
+      "lon": -48.5031,
+      "lat": -1.4521,
+      "motif": "ver-o-peso",
+      "visualReference": {
+        "url": "https://commons.wikimedia.org/wiki/File:Ver-oPeso-Belem.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/47/Ver-oPeso-Belem.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "checkedAt": "2026-11-26",
+        "features": "Mercado azul de ferro, quatro torres e cobertura cerâmica."
+      }
+    },
+    {
+      "id": "iphan:20",
+      "name": "Elevador Lacerda",
+      "sourceName": "Elevador Lacerda",
+      "municipalityId": "2927408",
+      "sourceId": "iphan-sicg",
+      "sourceRecordId": "20",
+      "sourceUrl": "https://sicg.iphan.gov.br/sicg/bem/visualizar/20",
+      "lon": -38.513,
+      "lat": -12.9744,
+      "motif": "elevador-lacerda",
+      "visualReference": {
+        "url": "https://commons.wikimedia.org/wiki/File:LacerdaLift-CCBY.jpg",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/LacerdaLift-CCBY.jpg/960px-LacerdaLift-CCBY.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "checkedAt": "2026-11-26",
+        "features": "Torre estreita clara, volumes de acesso e passarela elevada."
+      }
+    },
+    {
+      "id": "iphan:71",
+      "name": "Teatro José de Alencar",
+      "sourceName": "Teatro José de Alencar",
+      "municipalityId": "2304400",
+      "sourceId": "iphan-sicg",
+      "sourceRecordId": "71",
+      "sourceUrl": "https://sicg.iphan.gov.br/sicg/bem/visualizar/71",
+      "lon": -38.5315,
+      "lat": -3.7274,
+      "motif": "teatro-jose-de-alencar",
+      "visualReference": {
+        "url": "https://commons.wikimedia.org/wiki/File:Interior_do_Theatro_Jos%C3%A9_de_Alencar_04.jpg",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Interior_do_Theatro_Jos%C3%A9_de_Alencar_04.jpg/960px-Interior_do_Theatro_Jos%C3%A9_de_Alencar_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "checkedAt": "2026-11-26",
+        "features": "Ferro claro, arcos e painéis coloridos."
+      }
+    },
+    {
+      "id": "iphan:1057",
+      "name": "Forte dos Reis Magos",
+      "sourceName": "Forte dos Reis Magos",
+      "municipalityId": "2408102",
+      "sourceId": "iphan-sicg",
+      "sourceRecordId": "1057",
+      "sourceUrl": "https://sicg.iphan.gov.br/sicg/bem/visualizar/1057",
+      "lon": -35.195,
+      "lat": -5.7564,
+      "motif": "forte-reis-magos",
+      "visualReference": {
+        "url": "https://commons.wikimedia.org/wiki/File:Forte-reis-magos.jpg",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Forte-reis-magos.jpg/960px-Forte-reis-magos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "checkedAt": "2026-11-26",
+        "features": "Muralha clara baixa e planta fortificada."
+      }
+    },
+    {
+      "id": "iphan:648",
+      "name": "Igreja de São Francisco de Assis",
+      "sourceName": "Igreja de São Francisco de Assis",
+      "municipalityId": "3146107",
+      "sourceId": "iphan-sicg",
+      "sourceRecordId": "648",
+      "sourceUrl": "https://sicg.iphan.gov.br/sicg/bem/visualizar/648",
+      "lon": -43.5028,
+      "lat": -20.3866,
+      "motif": "sao-francisco-ouro-preto",
+      "visualReference": {
+        "url": "https://commons.wikimedia.org/wiki/File:SFrancisOuroPreto-CCBY.jpg",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/SFrancisOuroPreto-CCBY.jpg/960px-SFrancisOuroPreto-CCBY.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "checkedAt": "2026-11-26",
+        "features": "Torres arredondadas, frontão curvo e portais barrocos."
+      }
+    },
+    {
+      "id": "iphan:33057",
+      "name": "Missão de São Miguel Arcanjo",
+      "sourceName": "Missão de São Miguel Arcanjo - Núcleo Urbano",
+      "municipalityId": "4319158",
+      "sourceId": "iphan-sicg",
+      "sourceRecordId": "33057",
+      "sourceUrl": "https://sicg.iphan.gov.br/sicg/bem/visualizar/33057",
+      "lon": -54.5555,
+      "lat": -28.5481,
+      "motif": "sao-miguel-arcanjo",
+      "visualReference": {
+        "url": "https://commons.wikimedia.org/wiki/File:Ruinas-saomiguel1.jpg",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Ruinas-saomiguel1.jpg/960px-Ruinas-saomiguel1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "checkedAt": "2026-11-26",
+        "features": "Ruína de arenito avermelhado com torre parcial."
+      }
+    },
+    {
+      "id": "iphan:47394",
+      "name": "Igreja do Rosário e São Benedito",
+      "sourceName": "Complexo Arqueológico Igreja Nossa Senhora do Rosário e São Benedito",
+      "municipalityId": "5103403",
+      "sourceId": "iphan-sicg",
+      "sourceRecordId": "47394",
+      "sourceUrl": "https://sicg.iphan.gov.br/sicg/bem/visualizar/47394",
+      "lon": -56.0917,
+      "lat": -15.5958,
+      "motif": "rosario-cuiaba",
+      "visualReference": {
+        "url": "https://commons.wikimedia.org/wiki/File:Igreja_do_Ros%C3%A1rio_e_S%C3%A3o_Benedito2_%28Cuiab%C3%A1%29.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/23/Igreja_do_Ros%C3%A1rio_e_S%C3%A3o_Benedito2_%28Cuiab%C3%A1%29.jpg",
+        "checkedAt": "2026-11-26",
+        "features": "Fachada clara simples, frontão triangular e torre única com cúpula baixa."
+      }
+    },
+    {
+      "id": "wikidata:Q94923",
+      "name": "Jardim Botânico de Curitiba",
+      "sourceName": "Jardim Botânico de Curitiba",
+      "municipalityId": "4106902",
+      "sourceId": "wikidata",
+      "sourceRecordId": "Q94923",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q94923",
+      "lon": -49.23944444,
+      "lat": -25.44277778,
+      "motif": "jardim-botanico-curitiba",
+      "visualReference": {
+        "url": "https://commons.wikimedia.org/wiki/File:%27JardimBotanico.BotanicalGarden.CuritibaParanaBrasilBrazil.JPG",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/%27JardimBotanico.BotanicalGarden.CuritibaParanaBrasilBrazil.JPG/960px-%27JardimBotanico.BotanicalGarden.CuritibaParanaBrasilBrazil.JPG",
+        "checkedAt": "2026-11-26",
+        "features": "Estufa envidraçada com estrutura clara e três cúpulas."
+      }
+    },
+    {
+      "id": "wikidata:Q9092064",
+      "name": "Usina do Gasômetro",
+      "sourceName": "Usina do Gasômetro",
+      "municipalityId": "4314902",
+      "sourceId": "wikidata",
+      "sourceRecordId": "Q9092064",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q9092064",
+      "lon": -51.24112222,
+      "lat": -30.03404722,
+      "motif": "usina-gasometro",
+      "visualReference": {
+        "url": "https://commons.wikimedia.org/wiki/File:Usina_do_Gas%C3%B4metro_in_2025_%28zoom%29.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Usina_do_Gas%C3%B4metro_in_2025_%28zoom%29.jpg/960px-Usina_do_Gas%C3%B4metro_in_2025_%28zoom%29.jpg",
+        "checkedAt": "2026-11-26",
+        "features": "Edifício industrial de tijolos e chaminé alta."
+      }
+    },
+    {
+      "id": "wikidata:Q9054673",
+      "name": "Palácio dos Leões",
+      "sourceName": "Palácio dos Leões",
+      "municipalityId": "2111300",
+      "sourceId": "wikidata",
+      "sourceRecordId": "Q9054673",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q9054673",
+      "lon": -44.30678838344521,
+      "lat": -2.5270148192700423,
+      "motif": "palacio-leoes",
+      "visualReference": {
+        "url": "https://commons.wikimedia.org/wiki/File:SaoLuis-PalacioLeoes2.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/SaoLuis-PalacioLeoes2.jpg",
+        "checkedAt": "2026-11-26",
+        "features": "Fachada longa clara, janelas em arco e esculturas de leões no acesso."
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+[Unit]
+Description=Brasilciv usage analytics
+After=network.target
+
+[Service]
+Type=simple
+User=brasilciv-analytics
+Group=brasilciv-analytics
+WorkingDirectory=/opt/brasilciv-analytics/current
+ExecStart=/usr/bin/python3 -B -m analytics.server --host 127.0.0.1 --port 8790 --database /var/lib/brasilciv-analytics/analytics.sqlite3 --data-root /srv/brasilciv/current/data --static-root /opt/brasilciv-analytics/current/analytics/web --config /etc/brasilciv-analytics/config.json
+Restart=on-failure
+RestartSec=3
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/brasilciv-analytics
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+MemoryMax=256M
+TasksMax=64
+CPUQuota=50%
+TimeoutStopSec=15
+
+[Install]
+WantedBy=multi-user.target

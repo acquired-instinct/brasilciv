@@ -1,0 +1,348 @@
+{
+  "status": "Catálogo de pesquisa verificado; requer adaptação ao contrato de produção.",
+  "verifiedAt": "2026-11-26",
+  "selectionRule": "Seleção editorial inicial para arte própria, com locais nas cinco regiões. A cobertura não inclui todos os municípios.",
+  "artStatus": "Os motivos são propostas. Conferir fotografias e formas reais antes de implementar o desenho.",
+  "sources": [
+    {
+      "id": "iphan-sicg",
+      "publisher": "IPHAN",
+      "dataUrl": "https://geoserver.iphan.gov.br/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=SICG%3Atg_bem_classificacao&outputFormat=application%2Fjson&srsName=EPSG%3A4326&cql_filter=id_bem+IN+%28113%2C4015%2C753%2C40%2C780%2C20%2C71%2C1057%2C648%2C33057%2C47394%29",
+      "publishedCrs": "EPSG:4674",
+      "requestedCrs": "EPSG:4326",
+      "licenseNote": "O GetCapabilities não informa uma licença nem texto de restrição. Preservar atribuição; verificar os termos antes de publicar uma cópia ampla do catálogo."
+    },
+    {
+      "id": "wikidata",
+      "publisher": "Wikidata",
+      "dataUrl": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q6582098%7CQ79961%7CQ1328348%7CQ2337984%7CQ94923%7CQ10389750%7CQ82941%7CQ10343966%7CQ4155889%7CQ9054673%7CQ1434444%7CQ7777582%7CQ9092064%7CQ3304114&props=labels%7Cclaims&languages=pt%7Cen&format=json",
+      "license": "CC0",
+      "licenseUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing"
+    }
+  ],
+  "boundaryChecks": {
+    "minimum": "https://servicodados.ibge.gov.br/api/v4/malhas/municipios/2408102?formato=application/vnd.geo%2Bjson&qualidade=minima",
+    "maximum": "https://servicodados.ibge.gov.br/api/v4/malhas/municipios/2408102?formato=application/vnd.geo%2Bjson&qualidade=maxima"
+  },
+  "landmarks": [
+    {
+      "id": "iphan:113",
+      "municipalityId": "3550308",
+      "municipalityName": "São Paulo",
+      "stateId": "35",
+      "name": "MASP",
+      "sourceName": "Museu de Arte de São Paulo Assis Chateaubriand: edifício e acervo móvel  constituído pelos cavalete",
+      "source": "iphan-sicg",
+      "sourceRecordId": "113",
+      "sourceCode": "SP3550308BIED00001",
+      "sourceUrl": "https://sicg.iphan.gov.br/sicg/bem/visualizar/113",
+      "longitude": -46.6559,
+      "latitude": -23.5617,
+      "motif": "masp",
+      "motifIdea": "Pórticos vermelhos e volume suspenso.",
+      "validation": {
+        "sourceRecordObserved": true,
+        "currentMunicipalityExists": true,
+        "insideMinimumIbgeBoundary": true,
+        "insideMaximumIbgeBoundary": null,
+        "note": "Código do município extraído de co_iphan e conferido no cadastro atual."
+      }
+    },
+    {
+      "id": "iphan:4015",
+      "municipalityId": "3304557",
+      "municipalityName": "Rio de Janeiro",
+      "stateId": "33",
+      "name": "Cristo Redentor",
+      "sourceName": "Cristo Redentor, estátua erigida no Penhasco do Corcovado",
+      "source": "iphan-sicg",
+      "sourceRecordId": "4015",
+      "sourceCode": "RJ3304557BMAR00023",
+      "sourceUrl": "https://sicg.iphan.gov.br/sicg/bem/visualizar/4015",
+      "longitude": -43.2113,
+      "latitude": -22.952,
+      "motif": "cristo-redentor",
+      "motifIdea": "Estátua com braços abertos sobre o pedestal.",
+      "validation": {
+        "sourceRecordObserved": true,
+        "currentMunicipalityExists": true,
+        "insideMinimumIbgeBoundary": true,
+        "insideMaximumIbgeBoundary": null,
+        "note": "Código do município extraído de co_iphan e conferido no cadastro atual."
+      }
+    },
+    {
+      "id": "iphan:753",
+      "municipalityId": "5300108",
+      "municipalityName": "Brasília",
+      "stateId": "53",
+      "name": "Congresso Nacional",
+      "sourceName": "Congresso Nacional",
+      "source": "iphan-sicg",
+      "sourceRecordId": "753",
+      "sourceCode": "DF5300108BIED00017",
+      "sourceUrl": "https://sicg.iphan.gov.br/sicg/bem/visualizar/753",
+      "longitude": -47.8642,
+      "latitude": -15.7995,
+      "motif": "congresso-nacional",
+      "motifIdea": "Torres gêmeas e cúpulas opostas.",
+      "validation": {
+        "sourceRecordObserved": true,
+        "currentMunicipalityExists": true,
+        "insideMinimumIbgeBoundary": true,
+        "insideMaximumIbgeBoundary": null,
+        "note": "Código do município extraído de co_iphan e conferido no cadastro atual."
+      }
+    },
+    {
+      "id": "iphan:40",
+      "municipalityId": "1302603",
+      "municipalityName": "Manaus",
+      "stateId": "13",
+      "name": "Teatro Amazonas",
+      "sourceName": "Teatro Amazonas",
+      "source": "iphan-sicg",
+      "sourceRecordId": "40",
+      "sourceCode": "AM1302603BIED00002",
+      "sourceUrl": "https://sicg.iphan.gov.br/sicg/bem/visualizar/40",
+      "longitude": -60.0234,
+      "latitude": -3.1303,
+      "motif": "teatro-amazonas",
+      "motifIdea": "Corpo rosado e cúpula com padrão colorido.",
+      "validation": {
+        "sourceRecordObserved": true,
+        "currentMunicipalityExists": true,
+        "insideMinimumIbgeBoundary": true,
+        "insideMaximumIbgeBoundary": null,
+        "note": "Código do município extraído de co_iphan e conferido no cadastro atual."
+      }
+    },
+    {
+      "id": "iphan:780",
+      "municipalityId": "1501402",
+      "municipalityName": "Belém",
+      "stateId": "15",
+      "name": "Ver-o-Peso",
+      "sourceName": "Conjunto arquitetônico e paisagístico \"Ver-o-Peso\" e áreas adjacentes, Praça Pedro II e Boulevard",
+      "source": "iphan-sicg",
+      "sourceRecordId": "780",
+      "sourceCode": "PA1501402BICA00001",
+      "sourceUrl": "https://sicg.iphan.gov.br/sicg/bem/visualizar/780",
+      "longitude": -48.5031,
+      "latitude": -1.4521,
+      "motif": "ver-o-peso",
+      "motifIdea": "Mercado de ferro e suas quatro torres.",
+      "validation": {
+        "sourceRecordObserved": true,
+        "currentMunicipalityExists": true,
+        "insideMinimumIbgeBoundary": true,
+        "insideMaximumIbgeBoundary": null,
+        "note": "Código do município extraído de co_iphan e conferido no cadastro atual."
+      }
+    },
+    {
+      "id": "iphan:20",
+      "municipalityId": "2927408",
+      "municipalityName": "Salvador",
+      "stateId": "29",
+      "name": "Elevador Lacerda",
+      "sourceName": "Elevador Lacerda",
+      "source": "iphan-sicg",
+      "sourceRecordId": "20",
+      "sourceCode": "BA2927408BIOE00001",
+      "sourceUrl": "https://sicg.iphan.gov.br/sicg/bem/visualizar/20",
+      "longitude": -38.513,
+      "latitude": -12.9744,
+      "motif": "elevador-lacerda",
+      "motifIdea": "Torre vertical e passarela para a Cidade Alta.",
+      "validation": {
+        "sourceRecordObserved": true,
+        "currentMunicipalityExists": true,
+        "insideMinimumIbgeBoundary": true,
+        "insideMaximumIbgeBoundary": null,
+        "note": "Código do município extraído de co_iphan e conferido no cadastro atual."
+      }
+    },
+    {
+      "id": "iphan:71",
+      "municipalityId": "2304400",
+      "municipalityName": "Fortaleza",
+      "stateId": "23",
+      "name": "Teatro José de Alencar",
+      "sourceName": "Teatro José de Alencar",
+      "source": "iphan-sicg",
+      "sourceRecordId": "71",
+      "sourceCode": "CE2304400BIED00004",
+      "sourceUrl": "https://sicg.iphan.gov.br/sicg/bem/visualizar/71",
+      "longitude": -38.5315,
+      "latitude": -3.7274,
+      "motif": "teatro-jose-de-alencar",
+      "motifIdea": "Fachada metálica com arcos.",
+      "validation": {
+        "sourceRecordObserved": true,
+        "currentMunicipalityExists": true,
+        "insideMinimumIbgeBoundary": true,
+        "insideMaximumIbgeBoundary": null,
+        "note": "Código do município extraído de co_iphan e conferido no cadastro atual."
+      }
+    },
+    {
+      "id": "iphan:1057",
+      "municipalityId": "2408102",
+      "municipalityName": "Natal",
+      "stateId": "24",
+      "name": "Forte dos Reis Magos",
+      "sourceName": "Forte dos Reis Magos",
+      "source": "iphan-sicg",
+      "sourceRecordId": "1057",
+      "sourceCode": "RN2408102BIED00002",
+      "sourceUrl": "https://sicg.iphan.gov.br/sicg/bem/visualizar/1057",
+      "longitude": -35.195,
+      "latitude": -5.7564,
+      "motif": "forte-reis-magos",
+      "motifIdea": "Planta de fortificação junto ao estuário.",
+      "validation": {
+        "sourceRecordObserved": true,
+        "currentMunicipalityExists": true,
+        "insideMinimumIbgeBoundary": false,
+        "insideMaximumIbgeBoundary": true,
+        "note": "A malha mínima exclui o ponto costeiro. A consulta máxima do IBGE o inclui."
+      }
+    },
+    {
+      "id": "iphan:648",
+      "municipalityId": "3146107",
+      "municipalityName": "Ouro Preto",
+      "stateId": "31",
+      "name": "Igreja de São Francisco de Assis",
+      "sourceName": "Igreja de São Francisco de Assis",
+      "source": "iphan-sicg",
+      "sourceRecordId": "648",
+      "sourceCode": "MG3146107BIED00009",
+      "sourceUrl": "https://sicg.iphan.gov.br/sicg/bem/visualizar/648",
+      "longitude": -43.5028,
+      "latitude": -20.3866,
+      "motif": "sao-francisco-ouro-preto",
+      "motifIdea": "Fachada barroca e torres arredondadas.",
+      "validation": {
+        "sourceRecordObserved": true,
+        "currentMunicipalityExists": true,
+        "insideMinimumIbgeBoundary": true,
+        "insideMaximumIbgeBoundary": null,
+        "note": "Código do município extraído de co_iphan e conferido no cadastro atual."
+      }
+    },
+    {
+      "id": "iphan:33057",
+      "municipalityId": "4319158",
+      "municipalityName": "São Miguel das Missões",
+      "stateId": "43",
+      "name": "Missão de São Miguel Arcanjo",
+      "sourceName": "Missão de São Miguel Arcanjo - Núcleo Urbano",
+      "source": "iphan-sicg",
+      "sourceRecordId": "33057",
+      "sourceCode": "RS4319158BAST00015",
+      "sourceUrl": "https://sicg.iphan.gov.br/sicg/bem/visualizar/33057",
+      "longitude": -54.5555,
+      "latitude": -28.5481,
+      "motif": "sao-miguel-arcanjo",
+      "motifIdea": "Fachada das ruínas em pedra avermelhada.",
+      "validation": {
+        "sourceRecordObserved": true,
+        "currentMunicipalityExists": true,
+        "insideMinimumIbgeBoundary": true,
+        "insideMaximumIbgeBoundary": null,
+        "note": "Código do município extraído de co_iphan e conferido no cadastro atual."
+      }
+    },
+    {
+      "id": "iphan:47394",
+      "municipalityId": "5103403",
+      "municipalityName": "Cuiabá",
+      "stateId": "51",
+      "name": "Igreja do Rosário e São Benedito",
+      "sourceName": "Complexo Arqueológico Igreja Nossa Senhora do Rosário e São Benedito",
+      "source": "iphan-sicg",
+      "sourceRecordId": "47394",
+      "sourceCode": "MT5103403BAST00013",
+      "sourceUrl": "https://sicg.iphan.gov.br/sicg/bem/visualizar/47394",
+      "longitude": -56.0917,
+      "latitude": -15.5958,
+      "motif": "rosario-cuiaba",
+      "motifIdea": "Fachada e torre da igreja, com conferência visual antes do desenho.",
+      "validation": {
+        "sourceRecordObserved": true,
+        "currentMunicipalityExists": true,
+        "insideMinimumIbgeBoundary": true,
+        "insideMaximumIbgeBoundary": null,
+        "note": "Código do município extraído de co_iphan e conferido no cadastro atual."
+      }
+    },
+    {
+      "id": "wikidata:Q94923",
+      "municipalityId": "4106902",
+      "municipalityName": "Curitiba",
+      "stateId": "41",
+      "name": "Jardim Botânico de Curitiba",
+      "sourceName": "Jardim Botânico de Curitiba",
+      "source": "wikidata",
+      "sourceRecordId": "Q94923",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q94923",
+      "longitude": -49.23944444,
+      "latitude": -25.44277778,
+      "motif": "jardim-botanico-curitiba",
+      "motifIdea": "Estufa de vidro com cúpula central.",
+      "validation": {
+        "sourceRecordObserved": true,
+        "currentMunicipalityExists": true,
+        "insideMinimumIbgeBoundary": true,
+        "insideMaximumIbgeBoundary": null,
+        "note": "Município conferido pela posição na malha do IBGE. P131 da Wikidata pode apontar para bairro."
+      }
+    },
+    {
+      "id": "wikidata:Q9092064",
+      "municipalityId": "4314902",
+      "municipalityName": "Porto Alegre",
+      "stateId": "43",
+      "name": "Usina do Gasômetro",
+      "sourceName": "Usina do Gasômetro",
+      "source": "wikidata",
+      "sourceRecordId": "Q9092064",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q9092064",
+      "longitude": -51.24112222,
+      "latitude": -30.03404722,
+      "motif": "usina-gasometro",
+      "motifIdea": "Edifício industrial e chaminé alta.",
+      "validation": {
+        "sourceRecordObserved": true,
+        "currentMunicipalityExists": true,
+        "insideMinimumIbgeBoundary": true,
+        "insideMaximumIbgeBoundary": null,
+        "note": "Município conferido pela posição na malha do IBGE. P131 da Wikidata pode apontar para bairro."
+      }
+    },
+    {
+      "id": "wikidata:Q9054673",
+      "municipalityId": "2111300",
+      "municipalityName": "São Luís",
+      "stateId": "21",
+      "name": "Palácio dos Leões",
+      "sourceName": "Palácio dos Leões",
+      "source": "wikidata",
+      "sourceRecordId": "Q9054673",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q9054673",
+      "longitude": -44.30678838344521,
+      "latitude": -2.5270148192700423,
+      "motif": "palacio-leoes",
+      "motifIdea": "Fachada do palácio e leões no acesso.",
+      "validation": {
+        "sourceRecordObserved": true,
+        "currentMunicipalityExists": true,
+        "insideMinimumIbgeBoundary": true,
+        "insideMaximumIbgeBoundary": null,
+        "note": "Município conferido pela posição na malha do IBGE. P131 da Wikidata pode apontar para bairro."
+      }
+    }
+  ]
+}

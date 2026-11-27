@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Brasilciv | O Brasil em um mapa de estratégia</title>
+  <meta name="description" content="Explore 5.571 municípios brasileiros em um mapa de estratégia, com dados públicos e lugares reais.">
+  <link rel="canonical" href="https://escarlate.com/brasilciv/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Brasilciv">
+  <meta property="og:url" content="https://escarlate.com/brasilciv/">
+  <meta property="og:title" content="Brasilciv | O Brasil em um mapa de estratégia">
+  <meta property="og:description" content="Explore 5.571 municípios brasileiros em um mapa de estratégia, com dados públicos e lugares reais.">
+  <meta property="og:image" content="https://escarlate.com/brasilciv/social/brasilciv-v1.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Mapa ilustrado do Brasilciv com florestas e rios da região de Manaus.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Brasilciv | O Brasil em um mapa de estratégia">
+  <meta name="twitter:description" content="Explore 5.571 municípios brasileiros em um mapa de estratégia, com dados públicos e lugares reais.">
+  <meta name="twitter:image" content="https://escarlate.com/brasilciv/social/brasilciv-v1.jpg">
+  <meta name="twitter:image:alt" content="Mapa ilustrado do Brasilciv com florestas e rios da região de Manaus.">
+  <meta name="theme-color" content="#142333">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23142333' stroke='%23c9a45c' stroke-width='3'/%3E%3Cpath d='M32 12 52 32 32 52 12 32Z' fill='%23c9a45c'/%3E%3Ccircle cx='32' cy='32' r='11' fill='%23264153'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#search-input">Pesquisar um lugar</a>
+  <header id="topbar">
+    <button id="brand" class="brand" title="Voltar à visão do Brasil" aria-label="Brasilciv: voltar à visão do Brasil">
+      <span class="emblem" aria-hidden="true">◆</span><span>Brasilciv</span>
+    </button>
+    <div id="national-yields" class="yields" aria-label="Indicadores nacionais"></div>
+    <div class="spacer"></div>
+    <div class="search" role="search">
+      <span class="search-icon" aria-hidden="true">⌕</span>
+      <input id="search-input" type="search" placeholder="Município, marco ou instalação" autocomplete="off" spellcheck="false" role="combobox" aria-label="Pesquisar município, estado, marco ou instalação" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results" disabled>
+      <kbd aria-hidden="true">/</kbd>
+      <div id="search-results" class="panel search-results" role="listbox" aria-label="Lugares encontrados" hidden></div>
+    </div>
+    <nav class="top-actions" aria-label="Informações e compartilhamento">
+      <button id="share-button" class="button" aria-haspopup="dialog" title="Compartilhar este lugar">Compartilhar</button>
+      <button id="almanac-button" class="button" aria-haspopup="dialog">Almanaque</button>
+      <button id="help-button" class="button icon-button" aria-label="Ajuda de navegação" aria-haspopup="dialog">?</button>
+    </nav>
+  </header>
+
+  <main aria-label="Mapa e indicadores do Brasil">
+    <canvas id="map" tabindex="0" role="img" aria-label="Mapa do Brasil. Pesquise um lugar para consultar seus indicadores. Use as setas para mover o mapa e mais ou menos para alterar o zoom."></canvas>
+    <aside id="intro" class="panel intro" aria-labelledby="intro-title" hidden>
+      <button id="intro-close" class="close-button" aria-label="Fechar apresentação">×</button>
+      <p class="eyebrow">27 unidades da federação</p>
+      <h1 id="intro-title">Um país de muitos lugares.</h1>
+      <p>Explore o Brasil, de município em município, com dados do IBGE.</p>
+      <p class="intro-hint">Arraste o mapa. Aproxime para ver as sedes. Selecione um lugar para abrir sua ficha.</p>
+      <button id="explore-button" class="text-button">Pesquisar um lugar <span aria-hidden="true">↗</span></button>
+    </aside>
+
+    <aside id="place-panel" class="panel place-panel" aria-label="Ficha do lugar selecionado" hidden></aside>
+
+    <div class="map-controls panel" role="toolbar" aria-label="Controles do mapa">
+      <button id="zoom-in" aria-label="Aproximar o mapa" title="Aproximar (+)">+</button>
+      <button id="zoom-out" aria-label="Afastar o mapa" title="Afastar (-)">−</button>
+      <button id="reset-view" aria-label="Mostrar todo o Brasil" title="Mostrar todo o Brasil (0)">⌂</button>
+      <button id="labels-button" aria-label="Mostrar nomes no mapa" aria-pressed="true" title="Mostrar ou ocultar nomes (N)">Aa</button>
+    </div>
+
+    <div id="lens-dock" class="panel lens-dock" role="toolbar" aria-label="Lentes do mapa">
+      <span class="dock-label">Lentes</span>
+      <button data-lens="base" aria-pressed="true"><span aria-hidden="true">◇</span> Território</button>
+      <button data-lens="population" aria-pressed="false"><span aria-hidden="true">♟</span> População</button>
+      <button data-lens="gdp" aria-pressed="false"><span aria-hidden="true">◈</span> PIB</button>
+      <button data-lens="density" aria-pressed="false"><span aria-hidden="true">▦</span> Densidade</button>
+    </div>
+    <aside id="legend" class="panel legend" aria-label="Legenda da lente" hidden></aside>
+    <p id="map-note" class="map-note" hidden></p>
+
+    <div id="loading" class="panel loading" role="status" aria-live="polite">
+      <span class="loading-emblem" aria-hidden="true">◆</span>
+      <h2 id="loading-title">Preparando o mapa do Brasil</h2>
+      <p id="loading-text">Carregando territórios e indicadores do IBGE.</p>
+      <button id="retry-button" class="button" hidden>Tentar novamente</button>
+    </div>
+  </main>
+
+  <dialog id="almanac" class="panel dialog" aria-labelledby="almanac-title">
+    <div class="dialog-header"><div><p class="eyebrow">Guia dos dados</p><h2 id="almanac-title">Almanaque do Brasil</h2></div><button class="close-button" data-close aria-label="Fechar Almanaque">×</button></div>
+    <article id="almanac-content" class="dialog-content"></article>
+  </dialog>
+  <dialog id="help" class="panel dialog help-dialog" aria-labelledby="help-title">
+    <div class="dialog-header"><h2 id="help-title">Navegação pelo mapa</h2><button class="close-button" data-close aria-label="Fechar ajuda">×</button></div>
+    <div class="dialog-content">
+      <p>Arraste para mover o mapa. Use a roda do mouse, o gesto de pinça ou os botões + e − para alterar o zoom.</p>
+      <p>Selecione uma sede ou um território para abrir sua ficha. A pesquisa encontra todos os municípios, inclusive os que compartilham uma célula do mapa.</p>
+      <dl class="shortcuts">
+        <div><dt><kbd>/</kbd> ou <kbd>Ctrl K</kbd></dt><dd>Abrir a pesquisa</dd></div>
+        <div><dt><kbd>↑</kbd> <kbd>↓</kbd> e <kbd>Enter</kbd></dt><dd>Escolher um resultado da pesquisa</dd></div>
+        <div><dt><kbd>+</kbd> e <kbd>−</kbd></dt><dd>Alterar o zoom</dd></div>
+        <div><dt><kbd>0</kbd></dt><dd>Mostrar todo o Brasil</dd></div>
+        <div><dt><kbd>N</kbd></dt><dd>Mostrar ou ocultar nomes</dd></div>
+        <div><dt><kbd>Esc</kbd></dt><dd>Fechar a pesquisa ou a ficha</dd></div>
+      </dl>
+      <p>Com o mapa em foco, use as setas para mover a vista. O botão Compartilhar copia um link com o identificador do lugar e a lente escolhida.</p>
+    </div>
+  </dialog>
+  <dialog id="share" class="panel dialog share-dialog" aria-labelledby="share-title">
+    <div class="dialog-header"><h2 id="share-title">Compartilhar o mapa</h2><button class="close-button" data-close aria-label="Fechar compartilhamento">×</button></div>
+    <div class="dialog-content">
+      <p id="share-description">O link mantém o lugar selecionado e a lente.</p>
+      <label for="share-url">Link para este mapa</label>
+      <input id="share-url" type="url" readonly>
+      <button id="copy-link" class="button">Copiar link</button>
+      <p id="copy-status" role="status" aria-live="polite"></p>
+    </div>
+  </dialog>
+  <div id="announcement" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

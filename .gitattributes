@@ -1,0 +1,2 @@
+# Os arquivos gerados têm validação pelo pipeline; suas fontes ficam em pipeline/.
+web/data/** linguist-generated=true

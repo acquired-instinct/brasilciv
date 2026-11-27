@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="color-scheme" content="dark">
+  <title>Métricas de uso · Brasilciv</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./dashboard.css">
+  <script type="module" src="./dashboard.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#dashboard">Ir para as métricas</a>
+  <header class="topbar">
+    <a class="brand" href="../?analytics=off"><span class="emblem" aria-hidden="true">B</span> Brasilciv</a>
+    <span class="private-label">Painel privado</span>
+    <a class="map-link" href="../?analytics=off">Abrir o mapa <span aria-hidden="true">↗</span></a>
+  </header>
+  <main>
+    <div class="page-heading">
+      <div><p class="eyebrow">Exploração do Brasil</p><h1>Métricas de uso</h1><p id="window-label">Carregando o período...</p></div>
+      <div class="period-controls">
+        <fieldset class="segments period"><legend class="sr-only">Período do painel</legend>
+          <label><input type="radio" name="days" value="7"><span>7 dias</span></label>
+          <label><input type="radio" name="days" value="30" checked><span>30 dias</span></label>
+          <label><input type="radio" name="days" value="90"><span>90 dias</span></label>
+        </fieldset>
+        <button id="refresh" class="button" type="button">Atualizar</button>
+      </div>
+    </div>
+    <p id="updated-label" class="updated-label"></p>
+    <p id="load-status" class="sr-only" role="status" aria-live="polite">Buscando as métricas...</p>
+    <section id="error-state" class="notice error" role="alert" hidden>
+      <h2>As métricas não estão disponíveis</h2><p id="error-message"></p><button id="retry-summary" class="button" type="button">Tentar novamente</button>
+    </section>
+    <div id="dashboard" hidden aria-busy="true">
+      <section id="empty-state" class="notice" hidden><h2>Ainda não há visitas neste período</h2><p>Os números aparecerão quando o mapa receber visitas com a coleta ativa. Você pode mudar o período ou atualizar o painel.</p></section>
+      <section id="metrics" class="metrics-grid" aria-label="Indicadores do período"></section>
+      <div id="activity-totals" class="activity-totals"></div>
+      <div class="overview-grid">
+        <section class="panel daily-panel"><div class="section-heading"><h2>Visitas ao longo dos dias</h2><div class="chart-key"><span><i class="key-total"></i>Visitas</span><span><i class="key-exploring"></i>3+ lugares</span></div></div><div id="daily-chart"></div><details><summary>Ver os valores por dia</summary><div id="daily-table" class="table-wrap"></div></details></section>
+        <section class="panel distribution-panel"><h2>Lugares por visita</h2><p class="section-note">Lugares distintos de qualquer tipo.</p><div id="places-distribution"></div><p class="section-note bottom-note">Cada visita conta uma vez nesta distribuição.</p></section>
+      </div>
+      <section class="panel interest-panel" aria-labelledby="interest-title">
+        <div class="section-heading"><div><p class="eyebrow">Interesse municipal</p><h2 id="interest-title">Os municípios que despertam curiosidade</h2></div>
+          <fieldset class="segments map-segments"><legend class="sr-only">Medida do mapa</legend><label><input type="radio" name="map-metric" value="visits" checked><span>Visitas únicas</span></label><label><input type="radio" name="map-metric" value="visits_per_100k"><span>Por 100 mil habitantes</span></label></fieldset>
+        </div>
+        <p class="section-note">Apenas aberturas de fichas municipais. Cada visita conta uma vez por município.</p>
+        <div class="interest-grid">
+          <div class="map-column"><div class="map-frame"><canvas id="interest-map" role="img" aria-label="Mapa de interesse por município. A tabela ao lado contém os mesmos valores e permite selecionar cada município." aria-describedby="map-unit map-scale-note"></canvas><div class="map-message"><p id="map-status">Carregando os limites municipais...</p><button id="retry-map" type="button" class="button" hidden>Tentar carregar o mapa</button></div></div>
+            <p id="map-unit" class="legend-title"></p><div id="map-legend" class="map-legend"></div><p id="map-scale-note" class="section-note"></p><p id="population-note" class="section-note"></p>
+            <div id="map-selection" class="map-selection"></div><p id="selection-status" class="sr-only" role="status" aria-live="polite"></p>
+          </div>
+          <div class="municipality-list"><label for="municipality-search">Encontrar município</label><input type="search" id="municipality-search" placeholder="Nome, UF ou código IBGE" autocomplete="off"><p class="section-note">Ordem: maior valor da medida selecionada. Escolha um nome para inspecionar.</p><div id="municipality-table" class="table-wrap"></div><div class="pagination"><button id="previous-cities" class="button" type="button" aria-label="Página anterior de municípios">←</button><span id="municipality-count" aria-live="polite"></span><button id="next-cities" class="button" type="button" aria-label="Próxima página de municípios">→</button></div></div>
+        </div>
+      </section>
+      <div class="two-column">
+        <section class="panel"><h2>De onde vêm as visitas</h2><p class="section-note">A origem da primeira entrada define a visita.</p><div id="acquisition-table" class="table-wrap"></div><details><summary>Ver referência e campanha</summary><div id="acquisition-details" class="table-wrap"></div></details></section>
+        <section class="panel"><h2>Como os lugares são encontrados</h2><p class="section-note">Uma visita pode usar mais de uma entrada.</p><div id="place-sources" class="table-wrap"></div></section>
+      </div>
+      <section class="panel ranking-panel"><div class="section-heading"><div><h2>Lugares mais abertos</h2><p class="section-note">Até 25 por tipo, em ordem de visitas únicas. Cópias contam links copiados com sucesso.</p></div></div><div class="ranking-tabs" role="tablist" aria-label="Tipo de lugar"><button id="tab-municipality" type="button" role="tab" data-ranking="municipality" aria-selected="true" aria-controls="ranking-table">Municípios</button><button id="tab-landmark" type="button" role="tab" data-ranking="landmark" aria-selected="false" aria-controls="ranking-table" tabindex="-1">Marcos</button><button id="tab-platform" type="button" role="tab" data-ranking="platform" aria-selected="false" aria-controls="ranking-table" tabindex="-1">Instalações</button><button id="tab-state" type="button" role="tab" data-ranking="state" aria-selected="false" aria-controls="ranking-table" tabindex="-1">Estados</button></div><div id="ranking-table" class="table-wrap" role="tabpanel" aria-labelledby="tab-municipality" tabindex="0"></div></section>
+      <div class="two-column">
+        <section class="panel"><h2>Uso das lentes</h2><p class="section-note">Trocas feitas pelo visitante e fichas abertas em cada lente.</p><div id="lens-table" class="table-wrap"></div></section>
+        <section class="panel search-panel"><div class="section-heading"><div><h2>Buscas sem resultado</h2><p id="search-note" class="section-note"></p></div><p id="search-value" class="search-value"></p></div><div id="search-buckets" class="table-wrap"></div><p class="section-note">Cada avaliação ocorre após uma pausa ao digitar. O texto da busca não é coletado.</p></section>
+      </div>
+      <section class="panel performance-panel"><div class="section-heading"><div><p class="eyebrow">Experiência do mapa</p><h2>Desempenho por dispositivo</h2></div></div><p class="section-note">A abertura termina no primeiro desenho. p50 é a mediana; p95 é o tempo alcançado por 95% das páginas prontas.</p><div id="performance-cards" class="performance-grid"></div><p class="section-note">O tempo de desenho usa uma amostra aleatória de 10% das visitas. Um quadro lento leva mais de 33,34 ms para desenhar. Movimento e redesenho parado têm medidas separadas.</p><details><summary>Ver falhas de carregamento</summary><p class="section-note">Inclui falhas recuperáveis. Uma página pode ter mais de uma falha; ausência de tempo de abertura não comprova falha.</p><div id="load-errors" class="table-wrap"></div></details></section>
+      <footer><p id="coverage-label"></p><p>As contagens aproximam navegadores anônimos e visitas. Abas duplicadas podem compartilhar uma visita. Retornos exigem uma visita em outro dia UTC. O dia atual está parcial. Quadros usam amostra de 10% das visitas.</p><p>O painel mostra eventos recebidos. Links deste painel abrem o mapa com a coleta desativada.</p></footer>
+    </div>
+    <noscript><p class="notice">Ative o JavaScript para consultar as métricas.</p></noscript>
+  </main>
+</body>
+</html>
